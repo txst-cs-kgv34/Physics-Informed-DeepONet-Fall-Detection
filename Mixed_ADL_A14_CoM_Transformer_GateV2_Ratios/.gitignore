@@ -1,0 +1,4 @@
+logs/
+__pycache__/
+tests/__pycache__/
+*_Results.zip
